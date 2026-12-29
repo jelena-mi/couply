@@ -12,7 +12,11 @@ EXPOSE 8081
 FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
+COPY ["global.json", "."]
 COPY ["src/Couply.API/Couply.API.csproj", "src/Couply.API/"]
+COPY ["src/Couply.Infrastructure/Couply.Infrastructure.csproj", "src/Couply.Infrastructure/"]
+COPY ["src/Couply.Application/Couply.Application.csproj", "src/Couply.Application/"]
+COPY ["src/Couply.Domain/Couply.Domain.csproj", "src/Couply.Domain/"]
 RUN dotnet restore "./src/Couply.API/Couply.API.csproj"
 COPY . .
 WORKDIR "/src/src/Couply.API"
