@@ -18,8 +18,4 @@
     <ProjectReference Include="..\Couply.Infrastructure\Couply.Infrastructure.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Controllers\" />
-  </ItemGroup>
-
 </Project>

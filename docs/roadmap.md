@@ -36,10 +36,10 @@ Until authentication is implemented in Phase 2, a simulated identity with at lea
 ### Tasks
 
 **Repository**
-- [ ] README with setup instructions
-- [ ] `global.json` with the .NET 11 SDK, and `.editorconfig`
-- [ ] Update `Couply.API.http` to match the current endpoints
-- [ ] Restore all projects in the Dockerfile, and verify the image
+- [x] README with setup instructions
+- [x] `global.json` with the .NET 11 SDK, and `.editorconfig`
+- [x] Update `Couply.API.http` to match the current endpoints
+- [x] Restore all projects in the Dockerfile, and verify the image
 
 **Database**
 - [ ] PostgreSQL in Docker for local development
